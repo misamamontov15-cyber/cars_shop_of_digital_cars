@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&family=Roboto:wght@300&display=swap');
+img{
+  width: 400px;
+  height: 200px;
+  border: 1px solid #000;
+}
+body {
+  background-image: url(https://avatars.mds.yandex.net/i?id=2c346e1c2ddcfb7d68d15bb7b9934dc78c83eac5-5672525-images-thumbs&n=13);
+  background-size: 2300px; 
+}
+h1{
+  color: #A9A9A9;
+  width: 100px;
+}
+#menu1{
+position: relative;
+display: block;
+width: 100%;
+height: auto;
+z-index: 10;
+}
+#menu1 ul{
+position: relative;
+display: block;
+margin: 0px;
+padding: 0px;
+width: 100%;
+height: auto;
+list-style: none;
+}
+#menu1 > ul::after{
+display: block;
+width: 100%;
+height: 0px;
+clear: both;
+content: " ";
+}
+#menu1 ul li{
+position: relative;
+display: block;
+ float: left;
+width: auto;
+height: auto;
+}
+#menu1 ul li a{
+display: block;
+padding: 9px 25px 0px 25px;
+font-size: 14px;
+line-height: 1.3em;
+text-decoration: none;
+font-weight: bold;
+text-transform: uppercase;
+height: 36px;
+box-sizing: border-box;
+color: white;
+  background-color: black;
+}
+#menu1 ul li ul{
+position: absolute;
+top: 36px;
+left: 0px;
+display: none;
+width: 200px;
+background: #38b6ff;
+}
+#menu1 ul li:hover ul{
+display: block;
+}
+#menu1 ul li ul li{
+float: none;
+width: 100%;
+}
+
+#menu1 ul li ul li a{
+display: block;
+text-transform: none;
+height: auto;
+padding: 7px 25px;
+width: 100%;
+box-sizing: border-box;
+border-top: 1px solid #ffffff;
+color: white;
+}
+
+#menu1 ul li ul li:first-child a{
+border-top: 0px;
+}
+.custom-class {
+background-color: #42b0ff;
+border: 4px double black;
+  margin: 0px;
+}
+#custom-id {
+background-color: #42b0ff;
+border: 4px outset #afdeff;
+}
+h1, h2, h3, h4, h5 {
+font-family: ‘Open Sans’, sans-serif;
+font-weight: 600;
+}
+p {
+font-family: ‘Roboto’, sans-serif;
+font-weight: 300;
+}
+.car{
+  display: none;
+}
+.custom-class:hover + .car{
+  display: block;
+}
+.car:hover{
+  display: block;
+}
